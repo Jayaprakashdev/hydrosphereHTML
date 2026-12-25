@@ -20,13 +20,13 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'skandha_DB' );
+define( 'DB_NAME', 'hydrosph_skandha' );
 
 /** Database username */
-define( 'DB_USER', 'root' );
+define( 'DB_USER', 'hydrosph_skandha' );
 
 /** Database password */
-define( 'DB_PASSWORD', '' );
+define( 'DB_PASSWORD', 'skandha@123vi@' );
 
 /** Database hostname */
 define( 'DB_HOST', 'localhost' );
