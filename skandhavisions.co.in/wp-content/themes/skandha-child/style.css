@@ -1,0 +1,200 @@
+
+/* =================================
+   SKANDHA VISIONS BRAND SETTINGS
+================================= */
+
+:root {
+    --skandha-primary: #151515;
+    --skandha-secondary: #D9AD00;
+    --skandha-light: #F7F5EF;
+    --skandha-dark: #080808;
+    --skandha-white: #FFFFFF;
+    --skandha-text: #333333;
+}
+
+/* Global */
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--skandha-text);
+    background: #fff;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Buttons */
+
+.btn-skandha {
+    background: var(--skandha-secondary);
+    color: #151515;
+    border: 1px solid var(--skandha-secondary);
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.btn-skandha:hover {
+    background: var(--skandha-primary);
+    color: #fff;
+}
+
+/* Container */
+
+.skandha-section {
+    padding: 60px 0;
+}
+
+/* Product Cards */
+
+.skandha-product-card {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.skandha-product-card:hover {
+    border-color: var(--skandha-secondary);
+    box-shadow: 0 5px 20px rgba(0,0,0,.08);
+}
+
+/* Bootstrap Test */
+
+.bootstrap-test {
+    background: var(--skandha-primary);
+    color: white;
+    padding: 25px;
+    margin-bottom: 10px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* =================================
+   SKANDHA VISIONS HEADER
+================================= */
+
+.site-header {
+    background: #151515;
+    position: relative;
+    z-index: 999;
+    border-bottom: 2px solid var(--skandha-secondary);
+}
+
+.site-header .navbar {
+    background: #151515 !important;
+}
+
+/* Logo */
+
+.navbar-brand img,
+.navbar-brand .custom-logo {
+    max-height: 75px;
+    width: auto;
+}
+
+/* Navigation */
+
+.navbar-nav .menu-item > a {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 12px 8px;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .menu-item > a:hover,
+.navbar-nav .current-menu-item > a {
+    color: var(--skandha-secondary);
+}
+
+/* Header Icons */
+
+.header-icon {
+    color: #ffffff;
+    font-size: 21px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.header-icon:hover {
+    color: var(--skandha-secondary);
+}
+
+/* Mobile Menu */
+
+.navbar-toggler {
+    border: 1px solid var(--skandha-secondary);
+    box-shadow: none !important;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* =================================
+   PRODUCT SEARCH
+================================= */
+
+.skandha-search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 0;
+}
+
+.skandha-search-form input[type="search"] {
+    width: 200px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 9px 12px;
+}
+
+.skandha-search-form button {
+    background: transparent !important;
+    border: none;
+    color: #ffffff !important;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.skandha-search-form button:hover {
+    color: var(--skandha-secondary) !important;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 991px) {
+
+    .navbar-collapse {
+        padding-top: 20px;
+    }
+
+    .header-actions {
+        padding-top: 15px;
+        padding-bottom: 10px;
+    }
+
+    .navbar-nav .menu-item > a {
+        display: block;
+        padding: 12px 5px;
+        border-bottom: 1px solid #333;
+    }
+
+    .skandha-search-form {
+        width: 100%;
+    }
+
+    .skandha-search-form input[type="search"] {
+        width: 100%;
+    }
+
+}
