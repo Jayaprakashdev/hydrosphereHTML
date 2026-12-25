@@ -1,0 +1,159 @@
+
+/* =========================================
+   SKANDHA VISIONS - CUSTOM CHECKOUT
+========================================= */
+
+body.woocommerce-checkout {
+    background: #f7f6f2;
+}
+
+/* Main page container */
+body.woocommerce-checkout .col-full {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    box-sizing: border-box;
+}
+
+/* Remove Storefront sidebar and expand content */
+body.woocommerce-checkout #primary.content-area {
+    width: 100%;
+    float: none;
+    margin: 0;
+}
+
+body.woocommerce-checkout #secondary {
+    display: none;
+}
+
+/* Checkout block container */
+body.woocommerce-checkout .wp-block-woocommerce-checkout {
+    width: 100%;
+    max-width: 100%;
+    margin: 30px auto 60px;
+}
+
+/* Two-column checkout layout */
+body.woocommerce-checkout .wc-block-components-sidebar-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 380px;
+    gap: 35px;
+    align-items: start;
+}
+
+/* Main checkout section */
+body.woocommerce-checkout .wc-block-components-main {
+    width: 100%;
+    min-width: 0;
+}
+
+/* Order summary section */
+body.woocommerce-checkout .wc-block-components-sidebar {
+    width: 100%;
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid #e8e5df;
+    border-radius: 12px;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+/* Checkout section headings */
+body.woocommerce-checkout .wc-block-components-title {
+    color: #163c52;
+    font-weight: 700;
+}
+
+/* Checkout form sections */
+body.woocommerce-checkout .wc-block-components-checkout-step {
+    background: #ffffff;
+    border: 1px solid #e8e5df;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+/* Form labels */
+body.woocommerce-checkout .wc-block-components-text-input label,
+body.woocommerce-checkout .wc-block-components-combobox label {
+    color: #163c52;
+    font-weight: 500;
+}
+
+/* Form fields */
+body.woocommerce-checkout .wc-block-components-text-input input,
+body.woocommerce-checkout .wc-block-components-combobox .components-combobox-control__input,
+body.woocommerce-checkout .wc-block-components-address-form input,
+body.woocommerce-checkout .wc-block-components-address-form select {
+    min-height: 48px;
+    border: 1px solid #d8d8d8;
+    border-radius: 6px;
+}
+
+/* Focus state */
+body.woocommerce-checkout .wc-block-components-text-input input:focus,
+body.woocommerce-checkout .wc-block-components-address-form input:focus {
+    border-color: #163c52;
+    box-shadow: 0 0 0 1px #163c52;
+}
+
+/* Order summary title */
+body.woocommerce-checkout .wc-block-components-order-summary__title {
+    color: #163c52;
+    font-weight: 700;
+}
+
+/* Order summary borders */
+body.woocommerce-checkout .wc-block-components-totals-wrapper {
+    border-color: #e8e5df;
+}
+
+/* Place order button */
+body.woocommerce-checkout .wc-block-components-checkout-place-order-button {
+    width: 100%;
+    min-height: 52px;
+    background: #163c52 !important;
+    color: #ffffff !important;
+    border: 0;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+body.woocommerce-checkout .wc-block-components-checkout-place-order-button:hover {
+    background: #c49a55 !important;
+    color: #ffffff !important;
+}
+
+/* Links */
+body.woocommerce-checkout .wc-block-components a {
+    color: #163c52;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    body.woocommerce-checkout .col-full {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    body.woocommerce-checkout .wc-block-components-sidebar-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    body.woocommerce-checkout .wc-block-components-sidebar {
+        padding: 18px;
+    }
+
+    body.woocommerce-checkout .wc-block-components-checkout-step {
+        padding: 18px;
+    }
+
+    body.woocommerce-checkout .wp-block-woocommerce-checkout {
+        margin-top: 15px;
+    }
+}
